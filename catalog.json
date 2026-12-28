@@ -1,0 +1,105 @@
+{
+  "projects": [
+    {
+      "id": "featured-0",
+      "title": "T100 VR Triathlon",
+      "category": "VR sports",
+      "status": "Live event",
+      "platform": "Unity · Lusail, Qatar",
+      "description": "I designed and developed a VR training game for Qatar Calendar at the T100 Triathlon World Championship Final weekend in Lusail. Visitors put on a headset at the event and tried the triathlon experience for themselves.",
+      "visible": true,
+      "link": "",
+      "cover": "./work6.webp"
+    },
+    {
+      "id": "featured-1",
+      "title": "Jet Ski Race",
+      "category": "Phone controls",
+      "status": "Prototype",
+      "platform": "Unity · Browser controller",
+      "description": "Scan a QR code on the big screen and tilt your phone to steer. The controller runs in the browser without an app install. I’m tuning the steering response, boost and water movement for live event play.",
+      "visible": true,
+      "link": "",
+      "cover": "./work7.webp"
+    },
+    {
+      "id": "featured-2",
+      "title": "3D Football",
+      "category": "Mobile game",
+      "status": "Prototype",
+      "platform": "Unity · Mobile",
+      "description": "I’m developing a football game with player controls, menus and multiple modes. My latest addition is a working store that connects item selection and in-game currency to the purchase flow.",
+      "visible": true,
+      "link": "",
+      "cover": "./work8.webp"
+    },
+    {
+      "id": "siva-0",
+      "title": "Arabian Camel Legends",
+      "category": "Racing game",
+      "status": "Concept",
+      "platform": "Android & PC",
+      "description": "A desert racing concept set among the dunes and forts of the Gulf. The rider has to decide when to save stamina, when to cut inside a bend and when to sprint for the finish.",
+      "cover": "./work0.webp",
+      "link": "",
+      "visible": true
+    },
+    {
+      "id": "siva-1",
+      "title": "Coastline Rush",
+      "category": "Arcade driving",
+      "status": "Prototype",
+      "platform": "PC",
+      "description": "An arcade taxi prototype built around short timed fares. Pick up passengers, find a route through traffic and make the drop before the clock runs out.",
+      "cover": "./work1.webp",
+      "link": "",
+      "visible": true
+    },
+    {
+      "id": "siva-2",
+      "title": "Food Festival VR",
+      "category": "Virtual reality",
+      "status": "Concept",
+      "platform": "Meta Quest",
+      "description": "A one-minute festival challenge. One player steps into the kitchen in VR while spectators follow the action on a large LED wall from a third-person camera.",
+      "cover": "./work2.webp",
+      "link": "",
+      "visible": true
+    },
+    {
+      "id": "siva-3",
+      "title": "Pose Tracking System",
+      "category": "Motion capture",
+      "status": "Unity + Python",
+      "platform": "PC",
+      "description": "I connected a 32-point body tracker to Unity over TCP. The system recognises squats and T-poses and uses inverse kinematics to transfer the player’s movement to a 3D avatar in real time.",
+      "cover": "./work3.webp",
+      "link": "",
+      "visible": true
+    },
+    {
+      "id": "siva-4",
+      "title": "Two-Player Quiz",
+      "category": "Multiplayer",
+      "status": "Unity",
+      "platform": "Touch display",
+      "description": "I built a two-player quiz with live scoring and questions loaded at runtime. I used raycasts and colliders to register quick taps as both players compete for points.",
+      "cover": "./work4.webp",
+      "link": "",
+      "visible": true
+    },
+    {
+      "id": "siva-5",
+      "title": "Basketball Physics",
+      "category": "Sports",
+      "status": "Unity",
+      "platform": "3D physics",
+      "description": "I built a basketball throwing system using Unity rigidbodies. A predicted trajectory shows the player where the ball will go before they release the shot.",
+      "cover": "./work5.webp",
+      "link": "",
+      "visible": true
+    }
+  ],
+  "edit": false,
+  "rev": ""
+}

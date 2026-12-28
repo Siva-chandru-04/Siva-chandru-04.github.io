@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Siva Chandru, Unity game and VR developer</title>
+<meta name="description" content="Siva Chandru builds Unity games, VR experiences and event installations. Ride down the mountain and see the projects.">
+<meta name="theme-color" content="#0f2036">
+<link rel="icon" href="./favicon.svg">
+<link rel="stylesheet" href="./style.css">
+<link rel="preload" href="./mountains.webp" as="image">
+</head>
+<body><canvas aria-label="A snowboarder riding down a mountain"></canvas><div id="load">Loading the mountain</div><div id="shade"></div>
+<div id="intro"><div><h1>Siva<br>Chandru</h1><p>Unity game and VR developer</p></div><nav id="menu1" aria-label="Main"><button id="start">Start the ride</button><button data-go="projects">Projects</button><button data-go="about">About me</button><button data-go="hire">Hire me</button><button data-go="manage" class="edit" hidden>Manage projects</button></nav></div>
+<header id="top"><button id="name" aria-label="Back to the first screen">Siva Chandru</button><button data-go="projects">Projects</button><button data-go="about">About me</button><button data-go="hire">Hire me</button><button id="mute">Sound on</button></header>
+<div id="map" role="group" aria-label="Projects on the mountain"></div>
+<button id="card"><b></b><span></span><em>Open</em></button>
+<div id="say" role="status"></div><div id="keys"><span class="m"><b>Space</b>Jump and flip</span><span class="m"><b>&larr; &rarr;</b>Steer</span><span class="m"><b>E</b>Open project</span><span class="t">Tap to flip, drag to steer</span></div>
+<dialog id="panel"><div class="bar"><button data-go="projects">Projects</button><button data-go="about">About me</button><button data-go="hire">Hire me</button><button data-go="manage" class="edit" hidden>Manage projects</button><button id="close">Close</button></div><div class="body"></div></dialog>
+<noscript><p style="position:fixed;inset:0;padding:40px;background:#0f2036">Siva Chandru, Unity game and VR developer. This page needs JavaScript. You can write to sivachandru754@gmail.com.</p></noscript>
+<script>
+// If 3D cannot start, show the menu without the ride
+const flat = () => { const b = document.body; if (!b.classList.contains("ready")) { b.classList.add("ready", "flat"); b.dataset.mode = "intro" } }
+addEventListener("error", e => { if (e instanceof ErrorEvent) flat() }); addEventListener("unhandledrejection", flat)
+</script>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
