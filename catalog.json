@@ -20,7 +20,8 @@
       "description": "Scan a QR code on the big screen and tilt your phone to steer. The controller runs in the browser without an app install. I’m tuning the steering response, boost and water movement for live event play.",
       "visible": true,
       "link": "",
-      "cover": "./work7.webp"
+      "cover": "./work7.webp",
+      "video": "./jetski-play.mp4"
     },
     {
       "id": "featured-2",
@@ -108,7 +109,8 @@
       "description": "A first-person zombie survival game. You head down the road with your dog through forest, highway and town, with changing weather and light. Guns can be upgraded at the store between runs.",
       "cover": "./gravemile.webp",
       "link": "",
-      "visible": true
+      "visible": true,
+      "video": "./gravemile-play.mp4"
     },
     {
       "id": "volt-rivals",
