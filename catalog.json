@@ -194,7 +194,7 @@
       "category": "Two-player game",
       "status": "Prototype",
       "platform": "Two players, one screen",
-      "description": "Two players race to catch healthy food and avoid the junk. Catches in a row build a combo, and points double in the final rush. The player with the most points wins.",
+      "description": "Two players race to catch healthy food and avoid the junk. Catches in a row build a combo, and points double in the final rush. The player with the most points wins. The festival name on screen is part of my prototype. It is not an official festival game.",
       "cover": "./foodcatch.webp",
       "video": "./foodcatch-play.mp4",
       "link": "",
