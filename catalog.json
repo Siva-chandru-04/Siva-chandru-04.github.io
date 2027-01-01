@@ -79,7 +79,8 @@
       "description": "I connected a 32-point body tracker to Unity over TCP. The system recognises squats and T-poses and uses inverse kinematics to transfer the player’s movement to a 3D avatar in real time.",
       "cover": "./work3.webp",
       "link": "",
-      "visible": true
+      "visible": true,
+      "video": "./pose-play.mp4"
     },
     {
       "id": "siva-4",
@@ -161,6 +162,30 @@
       "cover": "./work12.webp",
       "link": "",
       "visible": true
+    },
+    {
+      "id": "blade-game",
+      "title": "Blade Game",
+      "category": "Two-player game",
+      "status": "Prototype",
+      "platform": "Two players, one screen",
+      "description": "A quick game for two players on one screen. Each player aims a spinning blade and throws it to collect the stars before time runs out.",
+      "cover": "./blade.webp",
+      "link": "",
+      "visible": true,
+      "video": "./blade-play.mp4"
+    },
+    {
+      "id": "interactive-floor",
+      "title": "Interactive Floor",
+      "category": "Event experience",
+      "status": "Live event",
+      "platform": "LED floor",
+      "description": "A glowing floor that reacts to people. As guests walk through, rings of light spread out from their steps.",
+      "cover": "./floor.webp",
+      "link": "",
+      "visible": true,
+      "video": "./floor-play.mp4"
     }
   ],
   "edit": false,
