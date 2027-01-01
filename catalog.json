@@ -68,7 +68,8 @@
       "description": "A one-minute festival challenge. One player steps into the kitchen in VR while spectators follow the action on a large LED wall from a third-person camera.",
       "cover": "./work2.webp",
       "link": "",
-      "visible": true
+      "visible": true,
+      "video": "./foodvr-play.mp4"
     },
     {
       "id": "siva-3",
@@ -186,6 +187,30 @@
       "link": "",
       "visible": true,
       "video": "./floor-play.mp4"
+    },
+    {
+      "id": "food-catch-duel",
+      "title": "Food Catch Duel",
+      "category": "Two-player game",
+      "status": "Prototype",
+      "platform": "Two players, one screen",
+      "description": "Two players race to catch healthy food and avoid the junk. Catches in a row build a combo, and points double in the final rush. The player with the most points wins.",
+      "cover": "./foodcatch.webp",
+      "video": "./foodcatch-play.mp4",
+      "link": "",
+      "visible": true
+    },
+    {
+      "id": "eat-food-to-pull",
+      "title": "Eat Food to Pull!",
+      "category": "Two-player game",
+      "status": "Prototype",
+      "platform": "Web and Unity",
+      "description": "A tug of war between two chefs. Players hit the falling food to gain energy and pull the rope, and junk food costs them energy. Drag the rope to your side to win.",
+      "cover": "./eatpull.webp",
+      "video": "./eatpull-play.mp4",
+      "link": "",
+      "visible": true
     }
   ],
   "edit": false,
