@@ -26,7 +26,7 @@
       "id": "featured-2",
       "title": "3D Football",
       "category": "Mobile game",
-      "status": "Prototype",
+      "status": "In development",
       "platform": "Unity · Mobile",
       "description": "I’m developing a football game with player controls, menus and multiple modes. My latest addition is a working store that connects item selection and in-game currency to the purchase flow.",
       "visible": true,
@@ -37,9 +37,9 @@
       "id": "siva-0",
       "title": "Arabian Camel Legends",
       "category": "Racing game",
-      "status": "Concept",
+      "status": "In development",
       "platform": "Android & PC",
-      "description": "A desert racing concept set among the dunes and forts of the Gulf. The rider has to decide when to save stamina, when to cut inside a bend and when to sprint for the finish.",
+      "description": "A desert camel racing game set among the dunes and forts of the Gulf. The rider has to decide when to save stamina, when to cut inside a bend and when to sprint for the finish.",
       "cover": "./work0.webp",
       "link": "",
       "visible": true
@@ -96,6 +96,72 @@
       "platform": "3D physics",
       "description": "I built a basketball throwing system using Unity rigidbodies. A predicted trajectory shows the player where the ball will go before they release the shot.",
       "cover": "./work5.webp",
+      "link": "",
+      "visible": true
+    },
+    {
+      "id": "gravemile",
+      "title": "Gravemile",
+      "category": "Zombie survival",
+      "status": "Upcoming",
+      "platform": "Unity · Android",
+      "description": "A first-person zombie survival game. You head down the road with your dog through forest, highway and town, with changing weather and light. Guns can be upgraded at the store between runs.",
+      "cover": "./gravemile.webp",
+      "link": "",
+      "visible": true
+    },
+    {
+      "id": "volt-rivals",
+      "title": "Volt Rivals",
+      "category": "3D fighting game",
+      "status": "Upcoming",
+      "platform": "Unity · Android",
+      "description": "A one-on-one 3D fighting game with four original fighters and four arenas. Players sidestep, build combos and save their meter for a super move. It has arcade, versus CPU and training modes, all on touch controls.",
+      "cover": "./work9.webp",
+      "link": "",
+      "visible": true
+    },
+    {
+      "id": "rift-pulse",
+      "title": "Rift Pulse",
+      "category": "Martial arts arena",
+      "status": "Upcoming",
+      "platform": "Unity · Android",
+      "description": "A sci-fi arena fighter built around one move, the Pulse Shift. Dodge a strike at the right moment to earn Rift energy, then spend it on a stronger special attack.",
+      "cover": "./work10.webp",
+      "link": "",
+      "visible": true
+    },
+    {
+      "id": "ashbell-run",
+      "title": "Ashbell Run",
+      "category": "Survival runner",
+      "status": "Upcoming",
+      "platform": "Unity · Android",
+      "description": "A first-person runner through three haunted mountain passes. Steer with one thumb and fire the crossbow with the other. Ring the bell to clear the path, and spend the gold you bring home on a bigger quiver.",
+      "cover": "./work11.webp",
+      "link": "",
+      "visible": true
+    },
+    {
+      "id": "falcon-flight",
+      "title": "Falcon Flight",
+      "category": "Flying game",
+      "status": "Upcoming",
+      "platform": "Unity",
+      "description": "Fly a falcon over desert dunes and mountains. Ride the wind to save stamina, hunt prey to stay fed, and race computer falcons.",
+      "cover": "./work12.webp",
+      "link": "",
+      "visible": true
+    },
+    {
+      "id": "goal-masters",
+      "title": "Goal Masters",
+      "category": "Penalty shootout",
+      "status": "Upcoming",
+      "platform": "Unity · Mobile",
+      "description": "A cartoon penalty shootout. Drag to aim, hold for power and release to shoot. Play against a computer goalkeeper with three difficulty levels, or with a friend on the same device.",
+      "cover": "./work13.webp",
       "link": "",
       "visible": true
     }
