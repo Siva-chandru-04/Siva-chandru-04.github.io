@@ -43,7 +43,8 @@
       "description": "A desert camel racing game set among the dunes and forts of the Gulf. The rider has to decide when to save stamina, when to cut inside a bend and when to sprint for the finish.",
       "cover": "./work0.webp",
       "link": "",
-      "visible": true
+      "visible": true,
+      "video": "./camel-play.mp4"
     },
     {
       "id": "siva-1",
@@ -121,7 +122,8 @@
       "description": "A one-on-one 3D fighting game with four original fighters and four arenas. Players sidestep, build combos and save their meter for a super move. It has arcade, versus CPU and training modes, all on touch controls.",
       "cover": "./work9.webp",
       "link": "",
-      "visible": true
+      "visible": true,
+      "video": "./volt-play.mp4"
     },
     {
       "id": "rift-pulse",
@@ -165,7 +167,8 @@
       "description": "A cartoon penalty shootout. Drag to aim, hold for power and release to shoot. Play against a computer goalkeeper with three difficulty levels, or with a friend on the same device.",
       "cover": "./work13.webp",
       "link": "",
-      "visible": true
+      "visible": true,
+      "video": "./goal-play.mp4"
     }
   ],
   "edit": false,
