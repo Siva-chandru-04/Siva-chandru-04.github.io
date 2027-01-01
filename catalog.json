@@ -157,18 +157,6 @@
       "cover": "./work12.webp",
       "link": "",
       "visible": true
-    },
-    {
-      "id": "goal-masters",
-      "title": "Goal Masters",
-      "category": "Penalty shootout",
-      "status": "Upcoming",
-      "platform": "Unity · Mobile",
-      "description": "A cartoon penalty shootout. Drag to aim, hold for power and release to shoot. Play against a computer goalkeeper with three difficulty levels, or with a friend on the same device.",
-      "cover": "./work13.webp",
-      "link": "",
-      "visible": true,
-      "video": "./goal-play.mp4"
     }
   ],
   "edit": false,
